@@ -8,3 +8,4 @@ This release represents the very beginning of the project.
 
 - Basic player movement
 - Experimental perspective
+An entire world. Built from characters.
